@@ -1,0 +1,23 @@
+{
+  "_ayuda": "Los modelos están alojados en la release v1 del repositorio público qorvoassistance/ia-android (enlace directo, sin inicio de sesión). Respeta los Términos de uso de Gemma: https://ai.google.dev/gemma/terms",
+  "modelos": [
+    {
+      "id": "gemma3-270m",
+      "nombre": "Gemma 3 270M",
+      "descripcion": "Muy ligero y rápido. Para móviles con poca memoria; responde de forma más simple.",
+      "archivo": "gemma3-270m-it-q8.task",
+      "tamano_mb": 304,
+      "ram_gb": 2,
+      "url": "https://github.com/qorvoassistance/ia-android/releases/download/v1/gemma3-270m-it-q8.task"
+    },
+    {
+      "id": "gemma3-1b",
+      "nombre": "Gemma 3 1B",
+      "descripcion": "Equilibrado: respuestas más completas que el 270M. Recomendado si tu móvil tiene 4 GB de RAM o más.",
+      "archivo": "Gemma3-1B-IT_seq128_q8_ekv1280.task",
+      "tamano_mb": 1045,
+      "ram_gb": 4,
+      "url": "https://github.com/qorvoassistance/ia-android/releases/download/v1/Gemma3-1B-IT_seq128_q8_ekv1280.task"
+    }
+  ]
+}
