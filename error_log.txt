@@ -1,0 +1,231 @@
+[0m[1;34m# Ensure build layout[0m
+[0m[1;30m# Create directory /home/runner/work/ia-android/ia-android/bin[0m
+[0m[1;34m# Check configuration tokens[0m
+[0m[1;34m# Preparing build[0m
+[0m[1;34m# Check requirements for android[0m
+[0m[1;30m# Search for Git (git)[0m
+[0m[1;30m#  -> found at /usr/bin/git[0m
+[0m[1;30m# Search for Cython (cython)[0m
+[0m[1;30m#  -> found at /opt/hostedtoolcache/Python/3.11.18/x64/bin/cython[0m
+[0m[1;30m# Search for Java compiler (javac)[0m
+[0m[1;30m#  -> found at /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/javac[0m
+[0m[1;30m# Search for Java keytool (keytool)[0m
+[0m[1;30m#  -> found at /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/keytool[0m
+[0m[1;34m# Install platform[0m
+[0m[1;30m# Run 'git config --get remote.origin.url' ...[0m
+[0m[1;30m# Cwd /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[0m
+https://github.com/kivy/python-for-android.git
+[0m[1;30m# Run 'git branch -vv' ...[0m
+[0m[1;30m# Cwd /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[0m
+* master 58d21141 [origin/master] Merge pull request #3321 from kivy/release-2026.05.09
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[1m[INFO][0m:    Recipe python3: version "3.11.9" requested
+[1m[INFO][0m:    Recipe hostpython3: version "3.11.9" requested
+[1m[INFO][0m:    Recipe kivy: version "2.3.1" requested
+[1m[INFO][0m:    Will compile for the following archs: arm64-v8a
+[1m[INFO][0m:    Found Android API target in $ANDROIDAPI: 35
+[1m[INFO][0m:    Available Android APIs are (35)
+[1m[INFO][0m:    Requested API target 35 is available, continuing.
+[1m[INFO][0m:    Found NDK dir in $ANDROIDNDK: /home/runner/.buildozer/android/platform/android-ndk-r28c
+[1m[INFO][0m:    Found NDK version 28c
+[1m[INFO][0m:    Getting NDK API version (i.e. minimum supported API) from user argument
+[1m[INFO][0m:    ccache is missing, the build will not be optimized in the future.
+[1m[90m[DEBUG][39m[0m:   All possible dists: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching name and arch: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching ndk_api and recipe: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[INFO][0m:    Of the existing distributions, the following meet the given requirements:
+[1m[INFO][0m:    	[32m[1mqorvoapp[0m: min API 24, includes recipes ([32mhostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six[0m), built for archs ([34marm64-v8a[0m
+[1m[INFO][0m:    [1m[94mqorvoapp has compatible recipes, using this one[0m
+[1m[INFO][0m:    Will compile for the following archs: arm64-v8a
+[1m[INFO][0m:    Found Android API target in $ANDROIDAPI: 35
+[1m[INFO][0m:    Available Android APIs are (35)
+[1m[INFO][0m:    Requested API target 35 is available, continuing.
+[1m[INFO][0m:    Found NDK dir in $ANDROIDNDK: /home/runner/.buildozer/android/platform/android-ndk-r28c
+[1m[INFO][0m:    Found NDK version 28c
+[1m[INFO][0m:    Getting NDK API version (i.e. minimum supported API) from user argument
+[1m[INFO][0m:    ccache is missing, the build will not be optimized in the future.
+[1m[90m[DEBUG][39m[0m:   All possible dists: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching name and arch: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching ndk_api and recipe: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[INFO][0m:    Of the existing distributions, the following meet the given requirements:
+[1m[INFO][0m:    	[32m[1mqorvoapp[0m: min API 24, includes recipes ([32mhostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six[0m), built for archs ([34marm64-v8a[0m
+[1m[INFO][0m:    [1m[94mqorvoapp has compatible recipes, using this one[0m
+[1m[90m[DEBUG][39m[0m:   All possible dists: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching name and arch: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[90m[DEBUG][39m[0m:   Dist matching ndk_api and recipe: [<Distribution: name qorvoapp with recipes (hostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six)>]
+[1m[INFO][0m:    Of the existing distributions, the following meet the given requirements:
+[1m[INFO][0m:    	[32m[1mqorvoapp[0m: min API 24, includes recipes ([32mhostpython3, libffi, openssl, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, pyjnius, setuptools, android, kivy, certifi, idna, requests, chardet, urllib3, filetype, six[0m), built for archs ([34marm64-v8a[0m
+[1m[INFO][0m:    [1m[94mqorvoapp has compatible recipes, using this one[0m
+[1m[INFO][0m:    [36m-> directory context /home/runner/work/ia-android/ia-android/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/sdl2[39m
+[1m[INFO][0m:    [36m<- directory context /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[39m
+[1m[INFO][0m:    [36m-> directory context /home/runner/work/ia-android/ia-android/.buildozer/android/platform/build-arm64-v8a/dists/qorvoapp[39m
+[0m[1;30m# Run '/opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m pip install -q --user appdirs colorama>=0.3.3 jinja2 sh>=2, <3.0; sys_platform!="win32" meson ninja build toml packaging setuptools wheel~=0.43.0' ...[0m
+[0m[1;30m# Cwd None[0m
+[0m[1;34m# Apache ANT found at /home/runner/.buildozer/android/platform/apache-ant-1.9.4[0m
+[0m[1;34m# Android SDK found at /home/runner/.buildozer/android/platform/android-sdk[0m
+[0m[1;34m# Recommended android's NDK version by p4a is: 28c[0m
+[0m[1;34m# Android NDK found at /home/runner/.buildozer/android/platform/android-ndk-r28c[0m
+[0m[1;30m# Run '/opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m pythonforandroid.toolchain aab -h --color=always --storage-dir=/home/runner/work/ia-android/ia-android/.buildozer/android/platform/build-arm64-v8a --ndk-api=24 --ignore-setup-py --debug' ...[0m
+[0m[1;30m# Cwd /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[0m
+[0m[1;34m# Check application requirements[0m
+[0m[1;34m# Compile platform[0m
+[0m[1;30m# Run '/opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m pythonforandroid.toolchain create --dist_name=qorvoapp --bootstrap=sdl2 --requirements=python3==3.11.9,hostpython3==3.11.9,kivy==2.3.1,pyjnius,openssl,certifi --arch=arm64-v8a --copy-libs --color=always --storage-dir=/home/runne
+[0m[1;30m# Cwd /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[0m
+[0m[1;34m# Build the application #2[0m
+[0m[1;30m# Copy application source from /home/runner/work/ia-android/ia-android[0m
+[0m[1;30m# Remove directory and subdirectory /home/runner/work/ia-android/ia-android/.buildozer/android/app[0m
+[0m[1;30m# Create directory /home/runner/work/ia-android/ia-android/.buildozer/android/app[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/PUBLICAR.md to /home/runner/work/ia-android/ia-android/.buildozer/android/app/PUBLICAR.md[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/motores.py to /home/runner/work/ia-android/ia-android/.buildozer/android/app/motores.py[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/catalogo_modelos.json to /home/runner/work/ia-android/ia-android/.buildozer/android/app/catalogo_modelos.json[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/readme.md to /home/runner/work/ia-android/ia-android/.buildozer/android/app/readme.md[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/privacy_policy.md to /home/runner/work/ia-android/ia-android/.buildozer/android/app/privacy_policy.md[0m
+[0m[1;30m# Create directory /home/runner/work/ia-android/ia-android/.buildozer/android/app/assets[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/assets/logo.png to /home/runner/work/ia-android/ia-android/.buildozer/android/app/assets/logo.png[0m
+[0m[1;30m# Copy /home/runner/work/ia-android/ia-android/assets/wallpaper.png to /home/runner/work/ia-android/ia-android/.buildozer/android/app/assets/wallpaper.png[0m
+[0m[1;30m# copy /home/runner/work/ia-android/ia-android/.buildozer/applibs to /home/runner/work/ia-android/ia-android/.buildozer/android/app/_applibs[0m
+[0m[1;30m# Copy /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/buildozer/sitecustomize.py to /home/runner/work/ia-android/ia-android/.buildozer/android/app/sitecustomize.py[0m
+[0m[1;34m# Package the application[0m
+[0m[1;30m# project.properties updated[0m
+[0m[1;30m# Run '/opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m pythonforandroid.toolchain apk --bootstrap sdl2 --dist_name qorvoapp --name Qorvo --version 1.1.0 --package io.github.qorvoapp.qorvoapp --minsdk 24 --ndk-api 24 --private /home/runner/work/ia-android/ia-android/.buildozer/androi
+[0m[1;30m# Cwd /home/runner/work/ia-android/ia-android/.buildozer/android/platform/python-for-android[0m
+BUILD FAILURE: No main.py(c) found in your app directory. This
+file must exist to act as the entry point for you app. If your app is
+started by a file with a different name, rename it to main.py or add a
+main.py that loads it.
+[0m[1;31m# Command failed: ('/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'qorvoapp', '--name', 'Qorvo', '--version', '1.1.0', '--package', 'io.github.qorvoapp.qorvoapp', '--minsdk', '24', '--ndk-api', '24', '
+[0m[1;31m# Error code: 1[0m
+[0m[1;31m# ENVIRONMENT:[0m
+[0m[1;31m#     SHELL = '/bin/bash'[0m
+[0m[1;31m#     SELENIUM_JAR_PATH = '/usr/share/java/selenium-server.jar'[0m
+[0m[1;31m#     CONDA = '/usr/share/miniconda'[0m
+[0m[1;31m#     GITHUB_WORKSPACE = '/home/runner/work/ia-android/ia-android'[0m
+[0m[1;31m#     JAVA_HOME_11_X64 = '/usr/lib/jvm/temurin-11-jdk-amd64'[0m
+[0m[1;31m#     JAVA_HOME_25_X64 = '/usr/lib/jvm/temurin-25-jdk-amd64'[0m
+[0m[1;31m#     PKG_CONFIG_PATH = '/opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig'[0m
+[0m[1;31m#     GITHUB_PATH = '/home/runner/work/_temp/_runner_file_commands/add_path_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     GITHUB_ACTION = '__run_4'[0m
+[0m[1;31m#     JAVA_HOME = '/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64'[0m
+[0m[1;31m#     GITHUB_RUN_NUMBER = '25'[0m
+[0m[1;31m#     RUNNER_NAME = 'GitHub Actions 1000000024'[0m
+[0m[1;31m#     GRADLE_HOME = '/usr/share/gradle-9.9.3'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_OWNER_ID = '367869828'[0m
+[0m[1;31m#     ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE = '/opt/actionarchivecache'[0m
+[0m[1;31m#     XDG_CONFIG_HOME = '/home/runner/.config'[0m
+[0m[1;31m#     Python_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'[0m
+[0m[1;31m#     ANT_HOME = '/usr/share/ant'[0m
+[0m[1;31m#     JAVA_HOME_8_X64 = '/usr/lib/jvm/temurin-8-jdk-amd64'[0m
+[0m[1;31m#     GITHUB_TRIGGERING_ACTOR = 'qorvoassistance'[0m
+[0m[1;31m#     pythonLocation = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     GITHUB_REF_TYPE = 'branch'[0m
+[0m[1;31m#     HOMEBREW_CLEANUP_PERIODIC_FULL_DAYS = '3650'[0m
+[0m[1;31m#     ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED = '1'[0m
+[0m[1;31m#     ANDROID_NDK = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     BOOTSTRAP_HASKELL_NONINTERACTIVE = '1'[0m
+[0m[1;31m#     PWD = '/home/runner/work/ia-android/ia-android'[0m
+[0m[1;31m#     PIPX_BIN_DIR = '/opt/pipx_bin'[0m
+[0m[1;31m#     LOGNAME = 'runner'[0m
+[0m[1;31m#     GITHUB_ARTIFACTS_LIST = '/home/runner/work/_temp/_runner_file_commands/artifacts_list_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_ID = '1492766527'[0m
+[0m[1;31m#     GITHUB_ACTIONS = 'true'[0m
+[0m[1;31m#     USE_BAZEL_FALLBACK_VERSION = 'silent:'[0m
+[0m[1;31m#     ANDROID_NDK_LATEST_HOME = '/usr/local/lib/android/sdk/ndk/30.0.16248370'[0m
+[0m[1;31m#     SYSTEMD_EXEC_PID = '1663'[0m
+[0m[1;31m#     GITHUB_SHA = 'ba75fe047668689b56d41cb5009763102be07753'[0m
+[0m[1;31m#     GITHUB_WORKFLOW_REF = 'qorvoassistance/ia-android/.github/workflows/build.yml@refs/heads/main'[0m
+[0m[1;31m#     POWERSHELL_DISTRIBUTION_CHANNEL = 'GitHub-Actions-Linux'[0m
+[0m[1;31m#     RUNNER_ENVIRONMENT = 'github-hosted'[0m
+[0m[1;31m#     DOTNET_MULTILEVEL_LOOKUP = '0'[0m
+[0m[1;31m#     GOROOT_1_27_X64 = '/opt/hostedtoolcache/go/1.27.4/x64'[0m
+[0m[1;31m#     GITHUB_REF = 'refs/heads/main'[0m
+[0m[1;31m#     RUNNER_OS = 'Linux'[0m
+[0m[1;31m#     GITHUB_REF_PROTECTED = 'false'[0m
+[0m[1;31m#     HOME = '/home/runner'[0m
+[0m[1;31m#     GITHUB_API_URL = 'https://api.github.com'[0m
+[0m[1;31m#     LANG = 'C.UTF-8'[0m
+[0m[1;31m#     GOROOT_1_25_X64 = '/opt/hostedtoolcache/go/1.25.14/x64'[0m
+[0m[1;31m#     RUNNER_TRACKING_ID = 'github_073c6c56-fc1d-4e75-b589-1305f2745f1e'[0m
+[0m[1;31m#     RUNNER_ARCH = 'X64'[0m
+[0m[1;31m#     RUNNER_TEMP = '/home/runner/work/_temp'[0m
+[0m[1;31m#     GITHUB_STATE = '/home/runner/work/_temp/_runner_file_commands/save_state_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     EDGEWEBDRIVER = '/usr/local/share/edge_driver'[0m
+[0m[1;31m#     JAVA_HOME_21_X64 = '/usr/lib/jvm/temurin-21-jdk-amd64'[0m
+[0m[1;31m#     GITHUB_ENV = '/home/runner/work/_temp/_runner_file_commands/set_env_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     GITHUB_EVENT_PATH = '/home/runner/work/_temp/_github_workflow/event.json'[0m
+[0m[1;31m#     INVOCATION_ID = 'c5ef884c801d42588568b2af22071893'[0m
+[0m[1;31m#     GITHUB_EVENT_NAME = 'push'[0m
+[0m[1;31m#     GITHUB_RUN_ID = '48970044372'[0m
+[0m[1;31m#     JAVA_HOME_17_X64 = '/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64'[0m
+[0m[1;31m#     ANDROID_NDK_HOME = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     GITHUB_STEP_SUMMARY = '/home/runner/work/_temp/_runner_file_commands/step_summary_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     HOMEBREW_NO_AUTO_UPDATE = '1'[0m
+[0m[1;31m#     GITHUB_ACTOR = 'qorvoassistance'[0m
+[0m[1;31m#     NVM_DIR = '/home/runner/.nvm'[0m
+[0m[1;31m#     SGX_AESM_ADDR = '1'[0m
+[0m[1;31m#     GITHUB_RUN_ATTEMPT = '1'[0m
+[0m[1;31m#     ANDROID_HOME = '/usr/local/lib/android/sdk'[0m
+[0m[1;31m#     GITHUB_GRAPHQL_URL = 'https://api.github.com/graphql'[0m
+[0m[1;31m#     ACCEPT_EULA = 'Y'[0m
+[0m[1;31m#     USER = 'runner'[0m
+[0m[1;31m#     PSModulePath = '/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/7/Modules:/usr/share/az_15.6.1'[0m
+[0m[1;31m#     GITHUB_SERVER_URL = 'https://github.com'[0m
+[0m[1;31m#     PIPX_HOME = '/opt/pipx'[0m
+[0m[1;31m#     GECKOWEBDRIVER = '/usr/local/share/gecko_driver'[0m
+[0m[1;31m#     CHROMEWEBDRIVER = '/usr/local/share/chromedriver-linux64'[0m
+[0m[1;31m#     SHLVL = '0'[0m
+[0m[1;31m#     ANDROID_SDK_ROOT = '/usr/local/lib/android/sdk'[0m
+[0m[1;31m#     VCPKG_INSTALLATION_ROOT = '/usr/local/share/vcpkg'[0m
+[0m[1;31m#     GITHUB_ACTOR_ID = '367869828'[0m
+[0m[1;31m#     ACTIONS_ORCHESTRATION_ID = 'b062ca27-5498-8a7b-bbfd-23d00251e7ea.build.__default'[0m
+[0m[1;31m#     RUNNER_TOOL_CACHE = '/opt/hostedtoolcache'[0m
+[0m[1;31m#     ImageVersion = '20261207.385.1'[0m
+[0m[1;31m#     Python3_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     DOTNET_NOLOGO = '1'[0m
+[0m[1;31m#     GITHUB_ARTIFACTS = '/home/runner/work/_temp/_runner_file_commands/artifacts_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     GITHUB_WORKFLOW_SHA = 'ba75fe047668689b56d41cb5009763102be07753'[0m
+[0m[1;31m#     GITHUB_REF_NAME = 'main'[0m
+[0m[1;31m#     GITHUB_JOB = 'build'[0m
+[0m[1;31m#     LD_LIBRARY_PATH = '/opt/hostedtoolcache/Python/3.11.18/x64/lib'[0m
+[0m[1;31m#     XDG_RUNTIME_DIR = '/run/user/1001'[0m
+[0m[1;31m#     AZURE_EXTENSION_DIR = '/opt/az/azcliextensions'[0m
+[0m[1;31m#     GOROOT_1_26_X64 = '/opt/hostedtoolcache/go/1.26.11/x64'[0m
+[0m[1;31m#     GITHUB_REPOSITORY = 'qorvoassistance/ia-android'[0m
+[0m[1;31m#     Python2_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     ANDROID_NDK_ROOT = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     CHROME_BIN = '/usr/bin/google-chrome'[0m
+[0m[1;31m#     GITHUB_RETENTION_DAYS = '90'[0m
+[0m[1;31m#     JOURNAL_STREAM = '8:12419'[0m
+[0m[1;31m#     RUNNER_WORKSPACE = '/home/runner/work/ia-android'[0m
+[0m[1;31m#     LEIN_HOME = '/usr/local/lib/lein'[0m
+[0m[1;31m#     LEIN_JAR = '/usr/local/lib/lein/self-installs/leiningen-2.13.1-standalone.jar'[0m
+[0m[1;31m#     GITHUB_ACTION_REPOSITORY = ''[0m
+[0m[1;31m#     HCA_CLOUD_PROVIDER = 'azure'[0m
+[0m[1;31m#     PATH = '/home/runner/.buildozer/android/platform/apache-ant-1.9.4/bin:/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/opt/hostedtoolcache/Python/3.11.18/x64/bin:/opt/hostedtoolcache/Python/3.11.18/x64:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.car
+[0m[1;31m#     GITHUB_BASE_REF = ''[0m
+[0m[1;31m#     GHCUP_INSTALL_BASE_PREFIX = '/usr/local'[0m
+[0m[1;31m#     CI = 'true'[0m
+[0m[1;31m#     SWIFT_PATH = '/usr/share/swift/usr/bin'[0m
+[0m[1;31m#     ImageOS = 'ubuntu22'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_OWNER = 'qorvoassistance'[0m
+[0m[1;31m#     GITHUB_HEAD_REF = ''[0m
+[0m[1;31m#     GITHUB_ACTION_REF = ''[0m
+[0m[1;31m#     ENABLE_RUNNER_TRACING = 'true'[0m
+[0m[1;31m#     GITHUB_WORKFLOW = 'Compilar APK'[0m
+[0m[1;31m#     DEBIAN_FRONTEND = 'noninteractive'[0m
+[0m[1;31m#     GITHUB_OUTPUT = '/home/runner/work/_temp/_runner_file_commands/set_output_b6945890-2785-4777-8652-ad3c8a3f6aa7'[0m
+[0m[1;31m#     AGENT_TOOLSDIRECTORY = '/opt/hostedtoolcache'[0m
+[0m[1;31m#     _ = '/opt/hostedtoolcache/Python/3.11.18/x64/bin/buildozer'[0m
+[0m[1;31m#     PACKAGES_PATH = '/home/runner/.buildozer/android/packages'[0m
+[0m[1;31m#     ANDROIDSDK = '/home/runner/.buildozer/android/platform/android-sdk'[0m
+[0m[1;31m#     ANDROIDNDK = '/home/runner/.buildozer/android/platform/android-ndk-r28c'[0m
+[0m[1;31m#     ANDROIDAPI = '35'[0m
+[0m[1;31m#     ANDROIDMINAPI = '24'[0m
+[0m[1;31m# [0m
+[0m[1;31m# Buildozer failed to execute the last command[0m
+[0m[1;31m# The error might be hidden in the log above this error[0m
+[0m[1;31m# Please read the full log, and search for it before[0m
+[0m[1;31m# raising an issue with buildozer itself.[0m
+[0m[1;31m# In case of a bug report, please add a full log with log_level = 2[0m
